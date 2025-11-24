@@ -116,4 +116,9 @@ Identifies funnel breakdowns, improving negotiation and follow-up strategies.
 
 Centralizes meetings, invoices, performance, and opportunities—providing leadership with a clear snapshot of branch health.
 
+#Screenshot
+
+<img width="1656" height="843" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/fd3bd2a1-76ad-4e1e-8ef3-00f53256785d" />
+
+
 
